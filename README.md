@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=24&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=COMPUTER+SCIENCE+ENGINEER;FULL+STACK+%26+IIoT+ARCHITECT;NATIONAL+JUNIOR+SCIENTIST+2023;PRESIDENT+%40+ACSES+%7C+GOOGLE+STUDENT+AMBASSADOR" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=23&pause=1000&color=00E5FF&center=true&vCenter=true&width=680&lines=COMPUTER+SCIENCE+ENGINEER;FULL-STACK+%26+IIoT+ARCHITECT;NATIONAL+JUNIOR+SCIENTIST+2023;PRESIDENT+%40+ACSES+%7C+GOOGLE+STUDENT+AMBASSADOR" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -17,21 +17,22 @@
 
 ---
 
-### 🛰️ MISSION CONTROL
-> **Computer Science & Engineering (B.Tech, 8.6 CGPA)** at **D.K.T.E. Society's Textile and Engineering Institute**, specializing in **Full-Stack Systems & Industrial IoT**. Awarded **National Junior Scientist (2023)** by the Ministry of Science & Technology — I engineer systems where hardware meets intelligence.
+### ⚡ About Me
+
+> **B.Tech Computer Science & Engineering (8.6 CGPA)** at **D.K.T.E. Society's Textile and Engineering Institute**, building at the intersection of **Full-Stack Software** and **Industrial IoT**. Awarded **National Junior Scientist (2023)** by the Ministry of Science & Technology.
 >
 > 🌌 **Explore my interactive portfolio:** [krishmahajan.dev](https://krishmahajan.dev)
 
 - 🏆 **National Recognition:** Showcased **Hand Gesture Vocalizer (HGV)** at **National Technology Week 2023** (Pragati Maidan, New Delhi), backed by **AIM NITI Aayog**, **DRDO**, **DST**, and **NCSTC**, and honored by Prime Minister **Narendra Modi**.
 - 🔬 **Research & Grants:** **INSPIRE MANAK** Awardee (₹1,00,000 national funding for *Life Protector on Roads*), **30th NCSC Open Nationals Child Scientist**, and **Top 36** nationally in **Youth Co:Lab by UNDP**.
 - 🏛️ **Leadership:** President of the **Association of Computer Sciences and Engineering Students (ACSES)** at DKTE, **Google Student Ambassador** (Cohort 2026 Lead), and **Campus Mantri @ GeeksforGeeks**.
-- 🤖 **Current Focus:** Scaling **Attendance Automator V5.0**, **IIoT Telemetry Systems**, & **Edge-AI Embedded Architectures**.
+- 🤖 **Currently Building:** Scaling **Attendance Automator V5.0**, **IIoT Telemetry Systems**, and **Edge-AI Embedded Architectures**.
 
 ---
 
-### 💻 THE TECH STACK
+### 🛠️ Tech Arsenal
 
-| Category | Technologies |
+| Domain | Stack |
 | :--- | :--- |
 | **Frontend** | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![Framer Motion](https://img.shields.io/badge/-Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white) ![GSAP](https://img.shields.io/badge/-GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black) |
 | **Backend** | ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/-C%2FC%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![REST APIs](https://img.shields.io/badge/-REST_APIs-00E5FF?style=flat-square&logo=fastapi&logoColor=black) |
@@ -41,7 +42,7 @@
 
 ---
 
-### 🚀 FEATURED INNOVATIONS
+### 🚀 Featured Systems
 
 <table>
   <tr>
@@ -82,14 +83,11 @@
   </tr>
 </table>
 
-#### 📅 Attendance Automator V5.0
-*Enterprise-grade academic portal automation.*
-- **Core:** Python (Selenium) + Next.js + Cloud Triggers.
-- **Impact:** Used by 500+ students for real-time academic tracking with 99.9% reliability in bypassing portal latency.
+> 📅 **Attendance Automator V5.0** — Enterprise-grade academic portal automation built with **Python (Selenium)**, **Next.js**, and **Cloud Triggers**, serving 500+ students with 99.9% reliability.
 
 ---
 
-### 📊 ANALYTICS HUB
+### 📊 GitHub Activity
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Krishmahajan334&theme=tokyonight&no-bg=true&no-frame=true&row=1&column=6" width="100%" alt="GitHub Trophies" />
@@ -112,7 +110,7 @@
 
 ---
 
-### 🏙️ ARCHITECTURE OF CODE (3D)
+### 🌐 Contribution Graph
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Krishmahajan334/Krishmahajan334/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Skyline" />
@@ -124,10 +122,9 @@
 
 ---
 
-### 🧠 PHILOSOPHY
-> *"The best way to predict the future is to build it. I don't just write code; I engineer digital-physical harmony."*
-
----
+<p align="center">
+  <em>"The best way to predict the future is to build it — engineering digital-physical harmony."</em>
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=00E5FF&height=100&section=footer" width="100%" alt="Footer Wave" />
