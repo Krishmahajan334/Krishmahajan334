@@ -42,42 +42,42 @@
 
 ---
 
-### 🚀 Featured Systems
+### 🚀 Featured Technology Products
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🦾 <a href="https://krishmahajan.dev/gallery/niti-aayog">Hand Gesture Vocalizer (HGV)</a></h4>
-      <sub><em>Assistive Technology • National Tech Week 2023</em></sub>
+      <h4>📡 <a href="https://github.com/Krishmahajan334/Tagtrix">Tagtrix — RFID-Controlled Shared Utility Controlling Device</a></h4>
+      <sub><em>Intelligent Systems • Product Release</em></sub>
       <ul>
-        <li><strong>Core:</strong> Arduino Uno R3, Flex Sensors, MPU6050 IMU, Signal Fusion & TTS.</li>
-        <li><strong>Impact:</strong> Translates kinetic sign-language gestures into real-time audible speech across 3 hardware iterations (V1–V3).</li>
+        <li><strong>Core:</strong> RFID Telemetry, Embedded C++, Microcontrollers, Relay Actuators, Usage Tracking.</li>
+        <li><strong>Impact:</strong> Reduces unauthorized resource access and prevents wasteful electricity and water consumption with customized usage tracking.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4>📡 <a href="https://github.com/Krishmahajan334/Tagtrix">Tagtrix: Smart RFID Access Control</a></h4>
-      <sub><em>Industrial IoT • Institutional Telemetry</em></sub>
+      <h4>💧 <a href="https://github.com/Krishmahajan334/AquaSense">AquaSense: IoT Smart Water Diagnostics System</a></h4>
+      <sub><em>Intelligent Systems • System Release</em></sub>
       <ul>
-        <li><strong>Core:</strong> Embedded C++, RFID Telemetry, Microcontrollers & Relay Actuators.</li>
-        <li><strong>Impact:</strong> Secures shared electricity & water infrastructure with identity-linked access and usage accountability.</li>
+        <li><strong>Core:</strong> ESP32 / ESP8266, Embedded C++, Flow Telemetry, Servo-Valves, Real-time Dashboards.</li>
+        <li><strong>Impact:</strong> Transforms resource management into a data-driven, self-balancing water system with automated valve regulation.</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>💧 <a href="https://github.com/Krishmahajan334/AquaSense">AquaSense: IoT Water Diagnostics</a></h4>
-      <sub><em>Intelligent Systems • Real-Time Telemetry</em></sub>
+      <h4>🦾 <a href="https://krishmahajan.dev/gallery/niti-aayog">Hand Gesture Vocalizer (HGV)</a></h4>
+      <sub><em>Intelligent Systems • National Tech Week Selection</em></sub>
       <ul>
-        <li><strong>Core:</strong> ESP32/ESP8266, Flow Telemetry, Servo-Valves & Live Dashboards.</li>
-        <li><strong>Impact:</strong> Multi-area water monitoring with automated valve regulation to prevent overflows and shortages.</li>
+        <li><strong>Core:</strong> Arduino Uno R3, Flex Sensors, MPU6050 IMU, Signal Fusion, TTS Synthesizers, C++.</li>
+        <li><strong>Impact:</strong> Showcased at National Technology Week 2023 (AIM NITI Aayog); empowers deaf and mute individuals with real-time speech translation across V1.0–V3.0.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h4>🚨 <a href="https://krishmahajan.dev/#projects">Life Protector on Roads</a></h4>
-      <sub><em>Edge Safety • INSPIRE MANAK (₹1,00,000 Grant)</em></sub>
+      <sub><em>Intelligent Systems • INSPIRE MANAK Awarded (₹1,00,000)</em></sub>
       <ul>
-        <li><strong>Core:</strong> Arduino Uno, GSM SIM800C, GPS 6MV2, MPU6050 & Shock Sensors.</li>
-        <li><strong>Impact:</strong> Detects high-G vehicular impacts and autonomously dispatches live GPS coordinates to emergency services.</li>
+        <li><strong>Core:</strong> Arduino Uno, GSM SIM800C, GPS 6MV2, MPU6050 IMU, Shock Sensors, C++ Firmware.</li>
+        <li><strong>Impact:</strong> Autonomously detects high-G vehicular impacts and dispatches live GPS coordinates to medical teams and police, bypassing bystander delays.</li>
       </ul>
     </td>
   </tr>
