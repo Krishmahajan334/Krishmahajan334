@@ -47,7 +47,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🦾 <a href="https://github.com/Krishmahajan334/Hand-Gesture-Vocalizer">Hand Gesture Vocalizer (HGV)</a></h4>
+      <h4>🦾 <a href="https://krishmahajan.dev/gallery/niti-aayog">Hand Gesture Vocalizer (HGV)</a></h4>
       <sub><em>Assistive Technology • National Tech Week 2023</em></sub>
       <ul>
         <li><strong>Core:</strong> Arduino Uno R3, Flex Sensors, MPU6050 IMU, Signal Fusion & TTS.</li>
@@ -73,7 +73,7 @@
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4>🚨 <a href="https://github.com/Krishmahajan334/Life-Protector-on-Roads">Life Protector on Roads</a></h4>
+      <h4>🚨 <a href="https://krishmahajan.dev/#projects">Life Protector on Roads</a></h4>
       <sub><em>Edge Safety • INSPIRE MANAK (₹1,00,000 Grant)</em></sub>
       <ul>
         <li><strong>Core:</strong> Arduino Uno, GSM SIM800C, GPS 6MV2, MPU6050 & Shock Sensors.</li>
@@ -88,10 +88,6 @@
 ---
 
 ### 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Krishmahajan334&theme=tokyonight&no-bg=true&no-frame=true&row=1&column=6" width="100%" alt="GitHub Trophies" />
-</p>
 
 <table align="center">
   <tr>
@@ -113,12 +109,23 @@
 ### 🌐 Contribution Graph
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Krishmahajan334/Krishmahajan334/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Skyline" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krishmahajan334/Krishmahajan334/main/profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Krishmahajan334/Krishmahajan334/main/profile-3d-contrib/profile-green.svg" />
+    <img src="https://raw.githubusercontent.com/Krishmahajan334/Krishmahajan334/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Skyline" />
+  </picture>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Krishmahajan334/Krishmahajan334/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
-</p>
+<details>
+  <summary>🐍 View Contribution Snake</summary>
+  <p align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krishmahajan334/Krishmahajan334/output/github-contribution-grid-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Krishmahajan334/Krishmahajan334/output/github-contribution-grid-snake.svg" />
+      <img src="https://raw.githubusercontent.com/Krishmahajan334/Krishmahajan334/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+    </picture>
+  </p>
+</details>
 
 ---
 
